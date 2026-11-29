@@ -4,7 +4,6 @@ package departmentstore.controller;
 import departmentstore.model.Employee;
 import departmentstore.enums.Department;
 import departmentstore.enums.ManagerType;
-
 import java.util.List;
 
 public class EmployeeController {

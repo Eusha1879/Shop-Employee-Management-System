@@ -3,7 +3,6 @@ package departmentstore.service;
 
 import departmentstore.model.Employee;
 import departmentstore.tree.TreeNode;
-
 import java.util.Queue;
 import java.util.LinkedList;
 import java.util.List;
