@@ -1,6 +1,8 @@
+
 package departmentstore.model;
 
 public class Employee {
+
     private String name;
     private String managerType;
     private String department;
@@ -14,14 +16,17 @@ public class Employee {
     public String getName() {
         return name;
     }
-    public String getManagerType(){
+
+    public String getManagerType() {
         return managerType;
     }
-    public String getDepartment(){
+
+    public String getDepartment() {
         return department;
     }
+
     @Override
-    public String toString(){
-        return name + " | " + managerType +  " | " + department;
+    public String toString() {
+        return name + " | " + managerType + " | " + department;
     }
 }
