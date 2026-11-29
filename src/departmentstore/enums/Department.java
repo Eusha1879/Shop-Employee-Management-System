@@ -1,4 +1,12 @@
 package departmentstore.enums;
-
-public class Department {
+public enum Department {
+    SALES,
+    HR,
+    FINANCE,
+    MARKETING,
+    OPERATIONS,
+    IT_DEVELOPMENT,
+    ACCOUNTING,
+    CUSTOMER_SERVICE,
+    TECHNICAL_SUPPORT
 }
